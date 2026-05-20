@@ -340,8 +340,10 @@ def tag_themes(paragraph: str) -> list[str]:
 # Replace with your Gumroad/LemonSqueezy verify endpoint in production.
 # For now, accept any key listed here OR any key whose SHA-256 prefix matches.
 _VALID_LICENSE_PREFIXES = {
-    # SHA-256(b"DEMO-FOR-OPERATOR")[:8] — operator's own bypass.
+    # SHA-256(b"DEMO-FOR-OPERATOR")[:8] — operator bypass.
     "9b2d6fb1",
+    # SHA-256(b"EDGARRISK-NOVELTY-2026-A4G7")[:8] — production v1 key (Gumroad).
+    "bc4c1307",
 }
 
 
