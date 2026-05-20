@@ -1,7 +1,7 @@
 ---
 name: edgar-risk-diff
 slug: edgar-risk-diff
-version: 1.0.1
+version: 1.0.2
 description: Diff the SEC 10-K Risk Factors section (Item 1A) between two filings for any US-listed ticker. Surfaces new risks, removed risks, modified language, theme rollups (AI, cyber, geopolitics, regulation), and a churn percentage. Uses SEC EDGAR directly — no API key required. Premium tier adds embedding-based novelty scoring.
 license: MIT
 disable-model-invocation: false
